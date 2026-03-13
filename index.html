@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DriveElite – Rental Kendaraan Premium</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ======= NAVBAR ======= -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo">
+        <span class="logo-icon">⬡</span>
+        Drive<span class="logo-accent">Elite</span>
+      </a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#beranda">Beranda</a></li>
+        <li><a href="#armada">Armada</a></li>
+        <li><a href="#layanan">Layanan</a></li>
+        <li><a href="#pesan">Pesan</a></li>
+        <li><a href="#testimoni">Testimoni</a></li>
+        <li><a href="#kontak">Kontak</a></li>
+      </ul>
+      <a href="#pesan" class="btn-nav">Booking Sekarang</a>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ======= HERO ======= -->
+  <section class="hero" id="beranda">
+    <div class="hero-bg">
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+      <div class="hero-grid"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge">✦ Rental Kendaraan Premium No.1</div>
+      <h1 class="hero-title">
+        Jelajahi Dunia<br />
+        Dengan <span class="text-gold">Gaya</span> &<br />
+        <span class="text-outline">Kenyamanan</span>
+      </h1>
+      <p class="hero-desc">
+        Armada kendaraan premium pilihan untuk setiap perjalanan Anda.
+        Dari city car hingga SUV mewah — kami siap melayani 24/7.
+      </p>
+      <div class="hero-actions">
+        <a href="#pesan" class="btn-primary">
+          <span>Pesan Sekarang</span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a href="#armada" class="btn-ghost">Lihat Armada</a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat">
+          <span class="stat-num" data-target="500">0</span><span>+</span>
+          <span class="stat-label">Armada</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="12000">0</span><span>+</span>
+          <span class="stat-label">Pelanggan</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="98">0</span><span>%</span>
+          <span class="stat-label">Kepuasan</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="car-showcase">
+        <div class="car-card-big">
+          <div class="car-emoji">🚗</div>
+          <div class="car-info-big">
+            <span class="car-tag">TERSEDIA</span>
+            <h3>Toyota Camry 2024</h3>
+            <p>Sedan Executive Premium</p>
+            <div class="car-price-big">Rp 850.000 <small>/hari</small></div>
+          </div>
+          <div class="car-features-mini">
+            <span>🛡️ Full Asuransi</span>
+            <span>⛽ BBM Termasuk</span>
+            <span>📍 Antar Jemput</span>
+          </div>
+        </div>
+        <div class="floating-badge badge-1">⭐ 4.9/5</div>
+        <div class="floating-badge badge-2">🔑 Ready</div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ======= MARQUEE ======= -->
+  <div class="marquee-wrapper">
+    <div class="marquee-track">
+      <span>Toyota</span><span class="dot">◆</span>
+      <span>Honda</span><span class="dot">◆</span>
+      <span>BMW</span><span class="dot">◆</span>
+      <span>Mercedes-Benz</span><span class="dot">◆</span>
+      <span>Mitsubishi</span><span class="dot">◆</span>
+      <span>Hyundai</span><span class="dot">◆</span>
+      <span>Nissan</span><span class="dot">◆</span>
+      <span>Suzuki</span><span class="dot">◆</span>
+      <span>Toyota</span><span class="dot">◆</span>
+      <span>Honda</span><span class="dot">◆</span>
+      <span>BMW</span><span class="dot">◆</span>
+      <span>Mercedes-Benz</span><span class="dot">◆</span>
+      <span>Mitsubishi</span><span class="dot">◆</span>
+      <span>Hyundai</span><span class="dot">◆</span>
+      <span>Nissan</span><span class="dot">◆</span>
+      <span>Suzuki</span><span class="dot">◆</span>
+    </div>
+  </div>
+
+  <!-- ======= ARMADA ======= -->
+  <section class="section" id="armada">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Pilihan Terbaik</span>
+        <h2 class="section-title">Armada <span class="text-gold">Premium</span> Kami</h2>
+        <p class="section-desc">Kendaraan terawat, bersih, dan siap melayani perjalanan Anda kapan saja</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="semua">Semua</button>
+        <button class="filter-btn" data-filter="sedan">Sedan</button>
+        <button class="filter-btn" data-filter="suv">SUV</button>
+        <button class="filter-btn" data-filter="mpv">MPV</button>
+        <button class="filter-btn" data-filter="sport">Sport</button>
+      </div>
+
+      <div class="cars-grid" id="carsGrid">
+
+        <div class="car-card" data-category="sedan" data-aos>
+          <div class="car-card-img">
+            <div class="car-emoji-large">🚗</div>
+            <span class="car-badge">Populer</span>
+          </div>
+          <div class="car-card-body">
+            <div class="car-meta"><span class="car-type">Sedan</span><span class="car-year">2023</span></div>
+            <h3>Toyota Camry</h3>
+            <div class="car-specs">
+              <span>👤 5 Orang</span>
+              <span>❄️ AC</span>
+              <span>⚙️ Matic</span>
+              <span>⛽ Bensin</span>
+            </div>
+            <div class="car-footer">
+              <div class="car-price">Rp 850.000<small>/hari</small></div>
+              <button class="btn-book" onclick="openModal('Toyota Camry', 'Rp 850.000')">Pesan</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="car-card" data-category="suv" data-aos>
+          <div class="car-card-img">
+            <div class="car-emoji-large">🚙</div>
+            <span class="car-badge badge-gold">Premium</span>
+          </div>
+          <div class="car-card-body">
+            <div class="car-meta"><span class="car-type">SUV</span><span class="car-year">2024</span></div>
+            <h3>Toyota Fortuner</h3>
+            <div class="car-specs">
+              <span>👤 7 Orang</span>
+              <span>❄️ AC</span>
+              <span>⚙️ Matic</span>
+              <span>⛽ Solar</span>
+            </div>
+            <div class="car-footer">
+              <div class="car-price">Rp 1.100.000<small>/hari</small></div>
+              <button class="btn-book" onclick="openModal('Toyota Fortuner', 'Rp 1.100.000')">Pesan</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="car-card" data-category="mpv" data-aos>
+          <div class="car-card-img">
+            <div class="car-emoji-large">🚐</div>
+            <span class="car-badge badge-green">Family</span>
+          </div>
+          <div class="car-card-body">
+            <div class="car-meta"><span class="car-type">MPV</span><span class="car-year">2023</span></div>
+            <h3>Toyota Innova</h3>
+            <div class="car-specs">
+              <span>👤 7 Orang</span>
+              <span>❄️ AC</span>
+              <span>⚙️ Manual</span>
+              <span>⛽ Solar</span>
+            </div>
+            <div class="car-footer">
+              <div class="car-price">Rp 750.000<small>/hari</small></div>
+              <button class="btn-book" onclick="openModal('Toyota Innova', 'Rp 750.000')">Pesan</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="car-card" data-category="sport" data-aos>
+          <div class="car-card-img">
+            <div class="car-emoji-large">🏎️</div>
+            <span class="car-badge badge-red">Eksklusif</span>
+          </div>
+          <div class="car-card-body">
+            <div class="car-meta"><span class="car-type">Sport</span><span class="car-year">2024</span></div>
+            <h3>BMW 3 Series</h3>
+            <div class="car-specs">
+              <span>👤 5 Orang</span>
+              <span>❄️ AC</span>
+              <span>⚙️ Matic</span>
+              <span>⛽ Bensin</span>
+            </div>
+            <div class="car-footer">
+              <div class="car-price">Rp 2.500.000<small>/hari</small></div>
+              <button class="btn-book" onclick="openModal('BMW 3 Series', 'Rp 2.500.000')">Pesan</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="car-card" data-category="suv" data-aos>
+          <div class="car-card-img">
+            <div class="car-emoji-large">🚙</div>
+            <span class="car-badge">Hemat</span>
+          </div>
+          <div class="car-card-body">
+            <div class="car-meta"><span class="car-type">SUV</span><span class="car-year">2023</span></div>
+            <h3>Honda CR-V</h3>
+            <div class="car-specs">
+              <span>👤 5 Orang</span>
+              <span>❄️ AC</span>
+              <span>⚙️ Matic</span>
+              <span>⛽ Bensin</span>
+            </div>
+            <div class="car-footer">
+              <div class="car-price">Rp 950.000<small>/hari</small></div>
+              <button class="btn-book" onclick="openModal('Honda CR-V', 'Rp 950.000')">Pesan</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="car-card" data-category="mpv" data-aos>
+          <div class="car-card-img">
+            <div class="car-emoji-large">🚐</div>
+            <span class="car-badge badge-green">Keluarga</span>
+          </div>
+          <div class="car-card-body">
+            <div class="car-meta"><span class="car-type">MPV</span><span class="car-year">2024</span></div>
+            <h3>Hyundai Stargazer</h3>
+            <div class="car-specs">
+              <span>👤 7 Orang</span>
+              <span>❄️ AC</span>
+              <span>⚙️ Matic</span>
+              <span>⛽ Bensin</span>
+            </div>
+            <div class="car-footer">
+              <div class="car-price">Rp 680.000<small>/hari</small></div>
+              <button class="btn-book" onclick="openModal('Hyundai Stargazer', 'Rp 680.000')">Pesan</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= LAYANAN ======= -->
+  <section class="section section-dark" id="layanan">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Mengapa Kami</span>
+        <h2 class="section-title">Layanan <span class="text-gold">Terbaik</span> Untuk Anda</h2>
+        <p class="section-desc">Kami berkomitmen memberikan pengalaman rental kendaraan yang tak terlupakan</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card" data-aos>
+          <div class="service-icon">🛡️</div>
+          <h3>Asuransi Lengkap</h3>
+          <p>Setiap kendaraan dilengkapi proteksi asuransi komprehensif untuk ketenangan pikiran Anda selama perjalanan.</p>
+        </div>
+        <div class="service-card" data-aos>
+          <div class="service-icon">📍</div>
+          <h3>Antar Jemput</h3>
+          <p>Layanan antar jemput ke lokasi Anda, bandara, hotel, atau mana saja yang Anda butuhkan di area kami.</p>
+        </div>
+        <div class="service-card" data-aos>
+          <div class="service-icon">🕐</div>
+          <h3>Layanan 24/7</h3>
+          <p>Tim kami siap membantu Anda kapan saja, siang maupun malam. Darurat? Hubungi kami sekarang.</p>
+        </div>
+        <div class="service-card" data-aos>
+          <div class="service-icon">🔧</div>
+          <h3>Kendaraan Terawat</h3>
+          <p>Semua armada kami menjalani perawatan rutin dan inspeksi ketat sebelum diserahkan kepada pelanggan.</p>
+        </div>
+        <div class="service-card" data-aos>
+          <div class="service-icon">💳</div>
+          <h3>Pembayaran Mudah</h3>
+          <p>Berbagai metode pembayaran tersedia: transfer bank, kartu kredit, dompet digital, dan tunai.</p>
+        </div>
+        <div class="service-card" data-aos>
+          <div class="service-icon">🗺️</div>
+          <h3>Sopir Profesional</h3>
+          <p>Pilihan dengan atau tanpa sopir. Sopir kami berpengalaman, ramah, dan menguasai rute terbaik.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= BOOKING FORM ======= -->
+  <section class="section" id="pesan">
+    <div class="container">
+      <div class="booking-wrapper">
+        <div class="booking-left">
+          <span class="section-tag">Booking Online</span>
+          <h2 class="section-title">Pesan Kendaraan <span class="text-gold">Impian</span> Anda</h2>
+          <p>Isi formulir dengan lengkap dan tim kami akan menghubungi Anda dalam waktu 5–15 menit.</p>
+          <div class="booking-perks">
+            <div class="perk"><span class="perk-icon">✅</span> Konfirmasi instan via WhatsApp</div>
+            <div class="perk"><span class="perk-icon">✅</span> Tidak ada biaya tersembunyi</div>
+            <div class="perk"><span class="perk-icon">✅</span> Bebas pembatalan 24 jam sebelumnya</div>
+            <div class="perk"><span class="perk-icon">✅</span> Harga terbaik dijamin</div>
+          </div>
+          <div class="booking-contact">
+            <a href="https://wa.me/6281234567890" class="btn-whatsapp" target="_blank">
+              <span>📱</span> Chat WhatsApp
+            </a>
+          </div>
+        </div>
+        <div class="booking-right">
+          <form class="booking-form" id="bookingForm" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nama">Nama Lengkap *</label>
+                <input type="text" id="nama" placeholder="Masukkan nama lengkap" required />
+                <span class="error-msg" id="err-nama"></span>
+              </div>
+              <div class="form-group">
+                <label for="telepon">No. WhatsApp *</label>
+                <input type="tel" id="telepon" placeholder="08xxxxxxxxxx" required />
+                <span class="error-msg" id="err-telepon"></span>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="kendaraan">Pilih Kendaraan *</label>
+                <select id="kendaraan" required>
+                  <option value="">-- Pilih Kendaraan --</option>
+                  <option value="Toyota Camry">Toyota Camry – Rp 850.000/hari</option>
+                  <option value="Toyota Fortuner">Toyota Fortuner – Rp 1.100.000/hari</option>
+                  <option value="Toyota Innova">Toyota Innova – Rp 750.000/hari</option>
+                  <option value="BMW 3 Series">BMW 3 Series – Rp 2.500.000/hari</option>
+                  <option value="Honda CR-V">Honda CR-V – Rp 950.000/hari</option>
+                  <option value="Hyundai Stargazer">Hyundai Stargazer – Rp 680.000/hari</option>
+                </select>
+                <span class="error-msg" id="err-kendaraan"></span>
+              </div>
+              <div class="form-group">
+                <label for="sopir">Dengan Sopir?</label>
+                <select id="sopir">
+                  <option value="tanpa">Tanpa Sopir (Lepas Kunci)</option>
+                  <option value="dengan">Dengan Sopir (+Rp 200.000/hari)</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="tanggalMulai">Tanggal Mulai *</label>
+                <input type="date" id="tanggalMulai" required />
+                <span class="error-msg" id="err-tanggal"></span>
+              </div>
+              <div class="form-group">
+                <label for="tanggalSelesai">Tanggal Selesai *</label>
+                <input type="date" id="tanggalSelesai" required />
+              </div>
+            </div>
+            <div class="form-group full">
+              <label for="lokasi">Lokasi Penjemputan *</label>
+              <input type="text" id="lokasi" placeholder="Contoh: Jl. Sudirman No. 10, Jakarta Pusat" required />
+              <span class="error-msg" id="err-lokasi"></span>
+            </div>
+            <div class="form-group full">
+              <label for="catatan">Catatan Tambahan</label>
+              <textarea id="catatan" rows="3" placeholder="Permintaan khusus, rute perjalanan, dll..."></textarea>
+            </div>
+
+            <div class="booking-summary" id="bookingSummary" style="display:none">
+              <div class="summary-title">📋 Ringkasan Pesanan</div>
+              <div class="summary-content" id="summaryContent"></div>
+            </div>
+
+            <button type="submit" class="btn-submit">
+              <span id="btnText">Kirim Pesanan</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= TESTIMONI ======= -->
+  <section class="section section-dark" id="testimoni">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Kata Mereka</span>
+        <h2 class="section-title">Pelanggan <span class="text-gold">Setia</span> Kami</h2>
+      </div>
+      <div class="testi-carousel" id="testiCarousel">
+        <div class="testi-track" id="testiTrack">
+          <div class="testi-card">
+            <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+            <p>"Pelayanannya luar biasa! Mobil bersih dan terawat, sopirnya ramah dan profesional. Pasti akan sewa lagi untuk perjalanan berikutnya."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">BR</div>
+              <div>
+                <strong>Budi Raharjo</strong>
+                <span>Jakarta Selatan</span>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+            <p>"Booking mudah, respon cepat. Fortuner yang saya sewa benar-benar dalam kondisi prima. Harga juga sangat kompetitif dibanding rental lain."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">SP</div>
+              <div>
+                <strong>Siti Permata</strong>
+                <span>Bandung</span>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+            <p>"Sudah 3 kali pakai DriveElite untuk family trip. Selalu memuaskan! Antar jemput tepat waktu, AC dingin, dan tidak ada biaya tersembunyi."</p>
+            <div class="testi-author">
+              <div class="testi-avatar">DW</div>
+              <div>
+                <strong>Denny Wijaya</strong>
+                <span>Surabaya</span>
+              </div>
+            </div>
+          </div>
+          <div class="testi-card">
+            <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+            <p>"Untuk keperluan bisnis, DriveElite adalah pilihan terbaik. Armada eksekutif yang membuat klien kami terkesan. Highly recommended!"</p>
+            <div class="testi-author">
+              <div class="testi-avatar">RL</div>
+              <div>
+                <strong>Rina Lestari</strong>
+                <span>Bali</span>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="testi-nav">
+          <button class="testi-btn" id="testiPrev">←</button>
+          <div class="testi-dots" id="testiDots"></div>
+          <button class="testi-btn" id="testiNext">→</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= KONTAK ======= -->
+  <section class="section" id="kontak">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Hubungi Kami</span>
+        <h2 class="section-title">Kami Siap <span class="text-gold">Membantu</span></h2>
+      </div>
+      <div class="kontak-grid">
+        <div class="kontak-card">
+          <div class="kontak-icon">📞</div>
+          <h3>Telepon</h3>
+          <p>+62 812-3456-7890</p>
+          <p>+62 811-9876-5432</p>
+        </div>
+        <div class="kontak-card">
+          <div class="kontak-icon">📧</div>
+          <h3>Email</h3>
+          <p>hello@driveelite.id</p>
+          <p>booking@driveelite.id</p>
+        </div>
+        <div class="kontak-card">
+          <div class="kontak-icon">📍</div>
+          <h3>Alamat</h3>
+          <p>Jl. Gatot Subroto No. 99</p>
+          <p>Jakarta Selatan, 12930</p>
+        </div>
+        <div class="kontak-card">
+          <div class="kontak-icon">🕐</div>
+          <h3>Jam Operasional</h3>
+          <p>Senin–Sabtu: 07.00–22.00</p>
+          <p>Minggu & Holiday: 08.00–20.00</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= FOOTER ======= -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo" style="font-size:1.5rem; margin-bottom:1rem">
+            <span class="logo-icon">⬡</span>
+            Drive<span class="logo-accent">Elite</span>
+          </div>
+          <p>Layanan rental kendaraan premium terpercaya. Perjalanan nyaman, berkesan, dan aman bersama kami.</p>
+          <div class="footer-social">
+            <a href="#" class="social-btn">ig</a>
+            <a href="#" class="social-btn">fb</a>
+            <a href="#" class="social-btn">tw</a>
+            <a href="#" class="social-btn">yt</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Navigasi</h4>
+          <ul>
+            <li><a href="#beranda">Beranda</a></li>
+            <li><a href="#armada">Armada</a></li>
+            <li><a href="#layanan">Layanan</a></li>
+            <li><a href="#pesan">Booking</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Layanan</h4>
+          <ul>
+            <li><a href="#">Rental Harian</a></li>
+            <li><a href="#">Rental Mingguan</a></li>
+            <li><a href="#">Rental Bulanan</a></li>
+            <li><a href="#">Wisata & Tour</a></li>
+            <li><a href="#">Antar Bandara</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Informasi</h4>
+          <ul>
+            <li><a href="#">Syarat & Ketentuan</a></li>
+            <li><a href="#">Kebijakan Privasi</a></li>
+            <li><a href="#">FAQ</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Karir</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2024 DriveElite. All rights reserved. Made with ❤️ in Indonesia</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ======= MODAL ======= -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose">×</button>
+      <div class="modal-icon">🎉</div>
+      <h3 id="modalTitle">Pesan Kendaraan</h3>
+      <p id="modalDesc">Anda akan memesan kendaraan ini.</p>
+      <div class="modal-actions">
+        <a href="#pesan" class="btn-primary" onclick="closeModal()">Isi Form Booking</a>
+        <a href="https://wa.me/6281234567890" class="btn-whatsapp" target="_blank">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======= SUCCESS TOAST ======= -->
+  <div class="toast" id="toast">
+    <span class="toast-icon">✅</span>
+    <span id="toastMsg">Pesanan berhasil dikirim!</span>
+  </div>
+
+  <!-- ======= BACK TO TOP ======= -->
+  <button class="back-to-top" id="backToTop" aria-label="Kembali ke atas">↑</button>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
